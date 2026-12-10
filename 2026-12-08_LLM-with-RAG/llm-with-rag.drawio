@@ -1,0 +1,73 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="OYYt5ts9F6_pVJAB_rKa">
+    <mxGraphModel dx="1102" dy="803" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="_cMJRiffPcvbbknzdi79-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#001DBC;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#ffffff;fillColor=#0050ef;" value="Prompt" vertex="1">
+          <mxGeometry height="60" width="120" x="45" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="_cMJRiffPcvbbknzdi79-2" edge="1" parent="1" source="_cMJRiffPcvbbknzdi79-1" style="endArrow=classic;html=1;rounded=1;strokeColor=#001DBC;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;startSize=8;endSize=7;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fillColor=#0050ef;" target="_cMJRiffPcvbbknzdi79-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="145" y="300" as="sourcePoint" />
+            <mxPoint x="225" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_cMJRiffPcvbbknzdi79-19" edge="1" parent="1" source="_cMJRiffPcvbbknzdi79-3" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="_cMJRiffPcvbbknzdi79-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_cMJRiffPcvbbknzdi79-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#001DBC;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#ffffff;fillColor=#0050ef;" value="LLM" vertex="1">
+          <mxGeometry height="60" width="120" x="685" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="_cMJRiffPcvbbknzdi79-11" edge="1" parent="1" source="_cMJRiffPcvbbknzdi79-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#001DBC;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;fillColor=#0050ef;" target="_cMJRiffPcvbbknzdi79-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_cMJRiffPcvbbknzdi79-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#001DBC;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#ffffff;fillColor=#0050ef;" value="Retriever" vertex="1">
+          <mxGeometry height="60" width="120" x="205" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="_cMJRiffPcvbbknzdi79-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#001DBC;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#ffffff;fillColor=#0050ef;" value="Knowledge Base" vertex="1">
+          <mxGeometry height="60" width="120" x="205" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="_cMJRiffPcvbbknzdi79-12" edge="1" parent="1" source="_cMJRiffPcvbbknzdi79-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#001DBC;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;fillColor=#0050ef;" target="_cMJRiffPcvbbknzdi79-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_cMJRiffPcvbbknzdi79-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#001DBC;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#ffffff;fillColor=#0050ef;" value="Relevant docs&lt;div&gt;from semantic and keyword search&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="_cMJRiffPcvbbknzdi79-13" edge="1" parent="1" source="_cMJRiffPcvbbknzdi79-8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#001DBC;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;fillColor=#0050ef;" target="_cMJRiffPcvbbknzdi79-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_cMJRiffPcvbbknzdi79-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#001DBC;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#ffffff;fillColor=#0050ef;" value="Re-ranking" vertex="1">
+          <mxGeometry height="60" width="120" x="525" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="_cMJRiffPcvbbknzdi79-18" edge="1" parent="1" source="_cMJRiffPcvbbknzdi79-9" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="_cMJRiffPcvbbknzdi79-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_cMJRiffPcvbbknzdi79-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#001DBC;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#ffffff;fillColor=#0050ef;" value="Augmented Prompt" vertex="1">
+          <mxGeometry height="60" width="120" x="685" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="_cMJRiffPcvbbknzdi79-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#001DBC;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#ffffff;fillColor=#0050ef;" value="Response" vertex="1">
+          <mxGeometry height="60" width="120" x="685" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="_cMJRiffPcvbbknzdi79-16" edge="1" parent="1" source="_cMJRiffPcvbbknzdi79-4" style="endArrow=classic;html=1;rounded=1;strokeColor=#001DBC;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;startSize=8;endSize=7;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;fillColor=#0050ef;" target="_cMJRiffPcvbbknzdi79-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="125" y="570" as="sourcePoint" />
+            <mxPoint x="175" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_cMJRiffPcvbbknzdi79-17" edge="1" parent="1" source="_cMJRiffPcvbbknzdi79-6" style="endArrow=classic;html=1;rounded=1;strokeColor=#001DBC;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;startSize=8;endSize=7;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;fillColor=#0050ef;" target="_cMJRiffPcvbbknzdi79-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="265" y="570" as="sourcePoint" />
+            <mxPoint x="315" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_cMJRiffPcvbbknzdi79-21" edge="1" parent="1" source="_cMJRiffPcvbbknzdi79-20" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="_cMJRiffPcvbbknzdi79-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_cMJRiffPcvbbknzdi79-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" value="Embedding Docs" vertex="1">
+          <mxGeometry height="60" width="120" x="205" y="480" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
